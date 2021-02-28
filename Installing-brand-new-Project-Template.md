@@ -2,7 +2,7 @@ After Installing dot net cli
 
 To create brand new wep api project use below command
 
-`dotnet new webapi`
+`dotnet new webapi -o TodoApi`
 
 
 
