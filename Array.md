@@ -1,0 +1,14 @@
+In C# There are two types of array They are Jagged Array and Rectangular Array.
+
+# Jagged Array
+  Jagged Array means at top level we have to define each individual array.
+
+` var jaggedArray = new int[3][];`
+ `jaggedArray[0] = new int[3]; //here we are specifying another array`
+ `jaggedArray[1] = new int[4]; //here we are specifying another array`
+
+
+ # Rectangular array
+  Rectangular three dimensional array.
+
+ `var recArray = new int[3,3]{{1,2,3},{1,2,3},{1,2,3}}`
