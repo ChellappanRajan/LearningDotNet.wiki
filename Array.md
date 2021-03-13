@@ -1,3 +1,5 @@
+
+In C# Array are fixed size, so once we defined it we cant change it size.
 In C# There are two types of array They are Jagged Array and Rectangular Array.
 
 # Jagged Array
