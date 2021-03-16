@@ -6,7 +6,6 @@
 
 * Class contains fields and method or function.
 
-
 There are two types of member in c#
 
 * Instance member which we can access it from an Object instance.
@@ -24,6 +23,21 @@ There are two types of member in c#
 * To represent singleton.
 
 Example: Console.WriteLine
+
+
+What is constructor?
+
+* Constructor will be called on object initialisation to set inital value.
+
+### Constructor overloading
+
+* Overloading means having method by the same name with different signature.
+
+****What is method signature?****
+
+Signature is what uniquely identifies the method.
+That is return type,it's name and it's type of parameter.
+
 
 
 
