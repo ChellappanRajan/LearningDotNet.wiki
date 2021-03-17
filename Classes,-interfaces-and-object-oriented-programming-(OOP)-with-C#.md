@@ -41,6 +41,25 @@ That is return type,it's name and it's type of parameter.
 
 It is used to avoid creating multiple constructor
    
+# Params Modifier
+
+Params Modifier used to pass multiple params to method 
+
+`class Math{`
+  `public void add(params int[] numbers){};`
+`}`
+
+`var cal = new Math();`
+`cal.add(1,2,3,4,4);`
+
+# The Ref Modifier
+
+To change value type to reference type
+
+# The Out Modifier
+
+out modifier will return value.
+
 
 
 
