@@ -16,7 +16,6 @@ There are two types of member in c#
 * Static: Accessible from class not an Object.
 
 `Console.WriteLine();`
-   
 
 ### Why we use static members?
 
@@ -38,6 +37,10 @@ What is constructor?
 Signature is what uniquely identifies the method.
 That is return type,it's name and it's type of parameter.
 
+# Object Initialiser
+
+It is used to avoid creating multiple constructor
+   
 
 
 
